@@ -89,3 +89,7 @@ raw/links/*
 
 # Anaconda Navigator project metadata
 anaconda_projects/
+
+# Homework datasets (too large for GitHub)
+my-work/08-deep-learning/data/
+my-work/08-deep-learning/data.zip*
