@@ -93,3 +93,7 @@ anaconda_projects/
 # Homework datasets (too large for GitHub)
 my-work/08-deep-learning/data/
 my-work/08-deep-learning/data.zip*
+# Homework 9 model files
+my-work/09-serverless/*.onnx
+my-work/09-serverless/*.onnx.data
+my-work/09-serverless/sample.jpeg
